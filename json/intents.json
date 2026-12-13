@@ -1,0 +1,86 @@
+{
+  "fallback": "I can only help with health-related questions, such as symptoms, medicines, nutrition, sleep, fitness or mental wellbeing. What would you like to know?",
+  "intents": [
+    {
+      "tag": "emergency",
+      "type": "emergency",
+      "patterns": ["chest pain", "can't breathe", "cannot breathe", "overdose", "unconscious", "severe bleeding", "stroke"],
+      "responses": ["This could be an emergency. Please contact your local emergency services or go to the nearest hospital right now. Don't wait for an online answer."]
+    },
+    {
+      "tag": "symptoms",
+      "type": "health",
+      "patterns": ["headache", "fever", "cough", "pain", "nausea", "dizzy", "rash", "symptom", "sore throat", "tired", "head hurts"]
+    },
+    {
+      "tag": "medicine",
+      "type": "health",
+      "patterns": ["medicine", "medication", "dose", "paracetamol", "ibuprofen", "antibiotic", "side effect", "vaccine", "medical", "condition"]
+    },
+    {
+      "tag": "lifestyle",
+      "type": "health",
+      "patterns": ["sleep", "diet", "nutrition", "exercise", "workout", "weight", "vitamin", "water intake", "strength", "muscle"]
+    },
+    {
+      "tag": "mental_health",
+      "type": "health",
+      "patterns": ["anxiety", "stress", "depress", "mental health", "panic", "burnout"]
+    },
+    {
+      "tag": "medical_conditions",
+      "type":"health",
+      "patterns": [
+      "AIDS",
+      "Acquired immunodeficiency syndrome",
+      "Common cold",
+      "Influenza",
+      "Flu",
+      "COVID-19",
+      "Hypertension",
+      "High blood pressure",
+      "Type 2 diabetes",
+      "Asthma",
+      "Allergic rhinitis",
+      "Hay fever",
+      "Gastroenteritis",
+      "Stomach flu",
+      "Migraine",
+      "Urinary tract infection",
+      "UTI",
+      "Pneumonia",
+      "Bronchitis",
+      "Sinusitis",
+      "Arthritis",
+      "Coronary heart disease",
+      "Chronic obstructive pulmonary disease",
+      "COPD",
+      "Gastroesophageal reflux disease",
+      "GERD",
+      "Depression",
+      "Anxiety disorders",
+      "Eczema",
+      "Anemia",
+      "Chickenpox",
+      "Strep throat",
+      "Conjunctivitis",
+      "Pink eye",
+      "Chronic kidney disease",
+      "Human immunodeficiency virus",
+      "HIV"
+      ]
+    },
+    {
+      "tag": "greeting",
+      "type": "smalltalk",
+      "patterns": ["hello", "hi", "hey", "good morning"],
+      "responses": ["Hello! Ask me anything about your health."]
+    },
+    {
+      "tag": "thanks",
+      "type": "smalltalk",
+      "patterns": ["thanks", "thank you"],
+      "responses": ["You're welcome! Take care of yourself."]
+    }
+  ]
+}
